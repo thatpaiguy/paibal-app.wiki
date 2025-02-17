@@ -1,46 +1,46 @@
-PAIBAL: Volleyball Matchmaking App
+# PAIBAL: Volleyball Matchmaking App
 
-Premise: A flexible, gamified platform for organizing volleyball leagues with weekly "season" matches, playoffs, and paid/free tournaments.
-Core Features
+* Premise: A flexible, gamified platform for organizing volleyball leagues with weekly "season" matches, playoffs, and paid/free tournaments.
+## Core Features
 
-    Season Structure
+    ### Season Structure
 
         Double-Elimination Bracket: Still considering this format.
 
         Match Formats: Best-of-3 or Best-of-5 games (leaning toward Best-of-5 for competitiveness).
 
-    Tournament Types
+   ### Tournament Types
 
-        Free Tournament:
+        * Free Tournament:
 
             No entry fee, no referees, optional leaderboard ranking.
 
-        Paid Tournament:
+        * Paid Tournament:
 
             Tiered entry fees (e.g., 20,20,50, $100 leagues) with a small platform cut.
 
             Payouts in Pai Points (redeemable for merch like custom sweatshirts) or real money.
 
-    Key Aspects
+    ### Key Aspects
 
-        Flexible Scheduling: Teams coordinate match times/locations independently.
+        * Flexible Scheduling: Teams coordinate match times/locations independently.
 
-        Gamified Leaderboard:
+        * Gamified Leaderboard:
 
             ELO/MMR ranking system.
 
             Video game-inspired UI (e.g., tiers like Bronze/Silver/Gold or B/BB/A/AA/Open).
 
-        User Accounts: Required for participation.
+        * User Accounts: Required for participation.
 
-Problems & Solutions
-1. Refs and Fair Score-Keeping
+## Problems & Solutions
+### 1. Refs and Fair Score-Keeping
 
-    Honor System for Free Tournaments: No refs; rely on trust.
+    * Honor System for Free Tournaments: No refs; rely on trust.
 
-    Paid Tournament Solutions:
+    * Paid Tournament Solutions:
 
-        Volunteer Refs:
+        ** Volunteer Refs:
 
             Users can volunteer to ref matches in their area.
 
@@ -48,23 +48,23 @@ Problems & Solutions
 
             Teams must verify the ref’s presence (via app check-in or post-match survey).
 
-        Fallback Options:
+        ** Fallback Options:
 
             Teams can agree to replay disputed points/games or bring their own ref.
 
             If refs no-show, teams can play without them (scores require mutual agreement).
 
-        Security Risks:
+        ** Security Risks:
 
             Potential for refs/teams to collude or exploit the system.
 
             "Goodwill" system (see below) to penalize bad actors.
 
-    Less Feasible Ideas:
+    * Less Feasible Ideas:
 
         Require video footage of matches for dispute resolution (slow and impractical).
 
-2. League/Season Structure
+### 2. League/Season Structure
 
     Sign-Up Deadlines:
 
